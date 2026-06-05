@@ -1,0 +1,130 @@
+{
+	"/": [
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/admin": [
+		"src/routes/admin/+layout.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/admin/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/admin/classes": [
+		"src/routes/admin/classes/+page.ts",
+		"src/routes/admin/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/admin/students": [
+		"src/routes/admin/students/+page.ts",
+		"src/routes/admin/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/admin/teachers": [
+		"src/routes/admin/teachers/+page.ts",
+		"src/routes/admin/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/api/attendanceSheet": [
+		"src/routes/api/attendanceSheet/+server.ts"
+	],
+	"/api/classes": [
+		"src/routes/api/classes/+server.ts"
+	],
+	"/api/classes/[id]": [
+		"src/routes/api/classes/[id]/+server.ts"
+	],
+	"/api/lectures": [
+		"src/routes/api/lectures/+server.ts"
+	],
+	"/api/lectures/[id]": [
+		"src/routes/api/lectures/[id]/+server.ts"
+	],
+	"/api/lectures/[id]/changeIsMarking": [
+		"src/routes/api/lectures/[id]/changeIsMarking/+server.ts"
+	],
+	"/api/lectures/[id]/changeStudentStatus": [
+		"src/routes/api/lectures/[id]/changeStudentStatus/+server.ts"
+	],
+	"/api/lectures/[id]/convertMarkingToSheet": [
+		"src/routes/api/lectures/[id]/convertMarkingToSheet/+server.ts"
+	],
+	"/api/students": [
+		"src/routes/api/students/+server.ts"
+	],
+	"/api/teachers": [
+		"src/routes/api/teachers/+server.ts"
+	],
+	"/student": [
+		"src/routes/student/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/student/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/student/[lectureId]": [
+		"src/routes/student/[lectureId]/+layout.ts",
+		"src/routes/student/+layout.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/student/[lectureId]/+layout.ts",
+		"src/routes/student/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/student/[lectureId]/mark_attendance": [
+		"src/routes/student/[lectureId]/+layout.ts",
+		"src/routes/student/+layout.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher": [
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_classes": [
+		"src/routes/teacher/assigned_classes/+page.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_classes/[id]": [
+		"src/routes/teacher/assigned_classes/[id]/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/teacher/assigned_classes/[id]/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_classes/[id]/[lectureId]": [
+		"src/routes/teacher/assigned_classes/[id]/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_lectures": [
+		"src/routes/teacher/assigned_lectures/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/teacher/assigned_lectures/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_lectures/[lectureId]": [
+		"src/routes/teacher/assigned_lectures/[lectureId]/+layout.ts",
+		"src/routes/teacher/assigned_lectures/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/teacher/assigned_lectures/[lectureId]/+layout.ts",
+		"src/routes/teacher/assigned_lectures/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_lectures/[lectureId]/attendance_sheets": [
+		"src/routes/teacher/assigned_lectures/[lectureId]/+layout.ts",
+		"src/routes/teacher/assigned_lectures/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/teacher/assigned_lectures/[lectureId]/qr_based_attendance": [
+		"src/routes/teacher/assigned_lectures/[lectureId]/+layout.ts",
+		"src/routes/teacher/assigned_lectures/+layout.ts",
+		"src/routes/teacher/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	]
+}
